@@ -1,10 +1,39 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"invite-desc": "[[Special:InviteEmail|تہاݙے دوستاں کوں وکی وچ شامل تھیوݨ دی دعوت ݙیوݨ کیتے ہک خاص صفحہ]]",
+	"invite-subject": "$1 چاہندے جو تساں {{SITENAME}} وچ شامل تھیوو!",
+	"invite-body": "سلام!\n\nتہاݙا دوست، $1، چاہندے جو تساں {{SITENAME}} وچ شامل تھیوو! اینکوں http://{{SERVERNAME}} تے ݙیکھو\n\nشامل تھیوݨ کیتے، بس ایں لنک تے کلک کرو تے سائن اپ کرو!\n$4\n\n{{SITENAME}} ٹیم",
+	"invite-email-anon-text": "مہربانی کرکے دعوت ای میل بھیجݨ کیتے [[Special:UserLogin|لاگ ان]] کرو۔",
+	"invite-not-logged-in": "لاگ ان کائنی",
+	"invite-message": "{{SITENAME}} تہاݙے دوستاں نال ودھ مزیدار ہے۔ بس ای میل پتے تے ہک دعوت پیغام داخل کرکے تے \"{{int:invite-customize-send}}\" تے کلک کرکے اپݨے دوستاں کوں {{SITENAME}} وچ شامل تھیوݨ دی دعوت ݙیوو",
+	"invite-skip-step": "اے مرحلہ چھوڑ ݙیوو",
+	"invite-sent": "تہاݙی دعوت بھیجی ڳئی ہے!",
+	"invite-back-to-userpage": "&gt; اپݨے ورتݨ آلا صفحے تے واپس ونڄو",
+	"invite-sent-thanks": "{{SITENAME}} بارے ڳالھ پھیلاوݨ کیتے شکریہ!",
+	"invite-more-friends": "ودھ دوستاں کوں دعوت ݙیوو",
+	"invite-your-friends": "آپݨے دوستاں کوں سݙا ݙیوو",
 	"invite-enter-emails": "ای میلاں درج کرو",
+	"invite-comma-separated": "(کئی پتیاں کیتے کامے نال وکھرے کرو)",
+	"invite-customize-email": "اپݨی ای میل مرضی مطابق بݨاؤ",
 	"invite-customize-subject": "موضوع",
-	"invite-customize-send": "ای میل بھیڄو"
+	"invite-customize-body": "ای میل متن",
+	"invite-customize-send": "ای میل بھیڄو",
+	"invite-share-article": "اپݨا مضمون اپݨے دوستاں نال ونڈو!",
+	"invite-send-new-article-to-friends": "زبردست۔ ہݨ تساکوں کجھ پڑھݨ آلے ݙیندے ہیں! اپݨا مضمون اپݨے دوستاں نال ونڈو۔ بس ہیٹھاں کلک کرو!",
+	"invite-my-friends": "میرے دوستاں کوں دعوت ݙیوو",
+	"invite-no-thanks": "کائنی، شکریہ",
+	"invite-invalid-page": "یا تاں ݙتا ڳیا صفحہ ناں درست کائنی ہئی، یا کوئی صفحہ ناں کائنی ݙتا ڳیا۔",
+	"invite-rate-subject": "$1 چاہندے جو تساں {{SITENAME}} تے $2 کوں درجہ ݙیوو",
+	"invite-edit-subject": "$1 چاہندے جو تساں {{SITENAME}} تے $2 ترمیم کرو",
+	"invite-view-subject": "$1 چاہندے جو تساں {{SITENAME}} تے *$2* پڑھو",
+	"invite-edit-body": "سلام!\n\nتہاݙا دوست، $1، {{SITENAME}} تے $4 ترمیم کرݨ وچ تہاݙی مدد چاہندے۔\n\nترمیم کرݨ کیتے اتھاں کلک کرو:\n\n$5\n\nتے $3 تے $2 کوں اپݨا {{SITENAME}} دوست شامل کرݨ نہ بھلو\n\n{{SITENAME}} ٹیم",
+	"invite-rate-body": "سلام!\n\nتہاݙا دوست، $1، چاہندے جو تساں {{SITENAME}} تے $4 کوں درجہ ݙیوو۔\n\nدرجہ ݙیوݨ کیتے اتھاں کلک کرو:\n\n$5\n\nتے $3 تے $2 کوں اپݨا {{SITENAME}} دوست شامل کرݨ نہ بھلو\n\n{{SITENAME}} ٹیم",
+	"invite-view-body": "سلام!\n\nتہاݙے دوست، $1، ہݨے {{SITENAME}} تے ہک نواں مضمون لکھیا ہے، تے چاہندے جو تساں اینکوں ݙیکھو!\n\nݙیکھݨ کیتے اتھاں کلک کرو:\n\n$5\n\nتے $3 تے $2 کوں اپݨا {{SITENAME}} دوست شامل کرݨ نہ بھلو\n\n{{SITENAME}} ٹیم",
+	"invite-friend-to-edit": "ہک دوست کوں ترمیم کرݨ دی دعوت ݙیوو",
+	"invite-friend-to-read": "ہک دوست کوں پڑھݨ دی دعوت ݙیوو"
 }
